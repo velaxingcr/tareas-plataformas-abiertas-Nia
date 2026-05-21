@@ -1,3 +1,11 @@
-# Tareas Plataformas Abiertas
+# Mi Biografía
 
-*Nombre de estudiante:* Estefania Quesada Vargas.
+**Nombre completo:** Estefania Quesada Vargas.
+**Edad:** 32
+**Carrera:** Ing. Informática
+
+## Hobbies
+
+Jugar COD
+Jugar Padel
+Viajar
